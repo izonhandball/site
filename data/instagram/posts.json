@@ -1,7 +1,43 @@
 {
-  "updatedAt": "2026-12-05T09:54:24.238Z",
+  "updatedAt": "2026-12-06T09:34:21.750Z",
   "source": "api",
   "posts": [
+    {
+      "id": "17887372848524199",
+      "permalink": "https://www.instagram.com/p/Dgk1HmIozHT/",
+      "timestamp": "2026-12-05T17:36:07+0000",
+      "media_type": "CAROUSEL_ALBUM",
+      "caption": "🔥 Ils sont enfin là ! 🔥\n\nLe HBC Izon vous présente ses nouveaux maillots pour la saison ! Une tenue pensée pour celles et ceux qui donnent tout sur le terrain, et pour tous les supporters qui vibrent dans les tribunes. 💪\n\nUn immense merci à nos partenaires BLS Paint et Maltha, sans qui ces maillots n’auraient pas vu le jour. Votre soutien compte énormément pour le club ! 🙏\n\nNouvelles couleurs, même passion, même fierté 🤾‍♂️ #HBCIZON #Handball #NouveauxMaillots",
+      "media": [
+        {
+          "src": "/instagram/17887372848524199-1.webp"
+        },
+        {
+          "src": "/instagram/17887372848524199-2.webp"
+        },
+        {
+          "src": "/instagram/17887372848524199-3.webp"
+        },
+        {
+          "src": "/instagram/17887372848524199-4.webp"
+        },
+        {
+          "src": "/instagram/17887372848524199-5.webp"
+        },
+        {
+          "src": "/instagram/17887372848524199-6.webp"
+        },
+        {
+          "src": "/instagram/17887372848524199-7.webp"
+        },
+        {
+          "src": "/instagram/17887372848524199-8.webp"
+        },
+        {
+          "src": "/instagram/17887372848524199-9.webp"
+        }
+      ]
+    },
     {
       "id": "18129408769907782",
       "permalink": "https://www.instagram.com/p/DghwZO4AB72/",
@@ -119,18 +155,6 @@
       "media": [
         {
           "src": "/instagram/18123475796280930-1.webp"
-        }
-      ]
-    },
-    {
-      "id": "18070092797639396",
-      "permalink": "https://www.instagram.com/reel/DgPUSpoBLjq/",
-      "timestamp": "2026-11-27T09:05:50+0000",
-      "media_type": "VIDEO",
-      "caption": "Mais toujours là pour venir supporter le HBC Izon 🤝#handball #hbcizon #sport #trend",
-      "media": [
-        {
-          "src": "/instagram/18070092797639396-1.webp"
         }
       ]
     },
