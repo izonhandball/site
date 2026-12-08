@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-07T10:38:12.641Z",
+  "updatedAt": "2026-12-08T12:29:32.981Z",
   "source": "api",
   "posts": [
+    {
+      "id": "18067957229632917",
+      "permalink": "https://www.instagram.com/p/DgpxLcuDRh4/",
+      "timestamp": "2026-12-07T15:37:54+0000",
+      "media_type": "CAROUSEL_ALBUM",
+      "caption": "LES RÉSULTATS DU WEEK-END // \n\nQuel week-end pour le HBC Izon ! 🔥\n\nCe week-end était un peu spécial : nous avons organisé un match dédié à nos supporters et à nos sponsors, avec la présentation de nos nouveaux maillots. \n\nMerci à nos partenaires, notamment BLS Paint et Maltha, pour leur soutien. Merci aussi à vous, supporters, d’être venus si nombreux pour faire vibrer la salle. Vous avez été notre 8e joueur ! 💛🖤❤️\n\nEt nos séniors ont fait honneur à ces nouvelles couleurs avec un triplé ! 🏆 \nNos jeunes n’ont pas démérité non plus. Ils ont livré de belles batailles, avec des victoires pour nos U11 et des matchs disputés jusqu’à la dernière seconde chez les U15 et les U18. 👏\n\nBravo à tous les joueurs, joueuses, coachs et bénévoles.  Et rendez-vous le week-end prochain pour le dernier match de l’année 2026. #hbciresultats #hcbizon #supporters",
+      "media": [
+        {
+          "src": "/instagram/18067957229632917-1.webp"
+        },
+        {
+          "src": "/instagram/18067957229632917-2.webp"
+        },
+        {
+          "src": "/instagram/18067957229632917-3.webp"
+        }
+      ]
+    },
     {
       "id": "17887372848524199",
       "permalink": "https://www.instagram.com/p/Dgk1HmIozHT/",
@@ -143,27 +161,6 @@
       "media": [
         {
           "src": "/instagram/18123475796280930-1.webp"
-        }
-      ]
-    },
-    {
-      "id": "18032735681879482",
-      "permalink": "https://www.instagram.com/p/DgFcPJYDaSp/",
-      "timestamp": "2026-11-23T13:02:15+0000",
-      "media_type": "CAROUSEL_ALBUM",
-      "caption": "RÉSULTATS DU WEEK-END | 21 & 22 NOVEMBRE 🔥\n\nUn week-end riche en émotions pour les couleurs du HBC Izon ! 💛🖤❤️🤾\n\nMention spéciale à nos Séniors Filles : victoire au match retour face au BEC ! 🔥 \nLe résultat est au rendez-vous, bravo les filles !\n\nCôté Séniors Garçons, l’aventure en Coupe de France s’arrête après un match compliqué face à Montpon. 😔 \n\nPlace maintenant au championnat, qui reprend dimanche !\n\nOn continue sur cette dynamique, rendez-vous dimanche à Izon ! 💪 #HBCIzon #handball #AllezIzon #hbciresultats",
-      "media": [
-        {
-          "src": "/instagram/18032735681879482-1.webp"
-        },
-        {
-          "src": "/instagram/18032735681879482-2.webp"
-        },
-        {
-          "src": "/instagram/18032735681879482-3.webp"
-        },
-        {
-          "src": "/instagram/18032735681879482-4.webp"
         }
       ]
     },
