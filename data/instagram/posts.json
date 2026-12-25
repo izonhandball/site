@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-24T07:58:04.980Z",
+  "updatedAt": "2026-12-25T08:15:06.568Z",
   "source": "api",
   "posts": [
+    {
+      "id": "18018803330763204",
+      "permalink": "https://www.instagram.com/p/DhVNZKMSpS_/",
+      "timestamp": "2026-12-24T12:32:49+0000",
+      "media_type": "IMAGE",
+      "caption": "Le HBC Izon vous souhaite de belles fêtes de fin d’année ! 🎄✨ \n\nJoueurs, joueuses, coachs, bénévoles, arbitres, parents, partenaires et supporters : merci de faire vivre le club à nos côtés. Profitez bien de vos proches et rechargez les batteries…\n\nOn se retrouve très vite sur les terrains ! 🤾‍♀️🤾‍♂️💪",
+      "media": [
+        {
+          "src": "/instagram/18018803330763204-1.webp"
+        }
+      ]
+    },
     {
       "id": "18114080156320340",
       "permalink": "https://www.instagram.com/reel/DhSWgarINeU/",
@@ -116,42 +128,6 @@
         },
         {
           "src": "/instagram/18141558073733346-3.webp"
-        }
-      ]
-    },
-    {
-      "id": "18138781381670745",
-      "permalink": "https://www.instagram.com/p/Dg0bR7PEbUr/",
-      "timestamp": "2026-12-11T18:58:11+0000",
-      "media_type": "CAROUSEL_ALBUM",
-      "caption": "Le Wrapped du HBC Izon est arrivé ! 💛🖤❤️\n\nVous vous êtes déjà demandé ce que vos joueurs écoutent avant d’entrer sur le terrain ? On a fouillé dans leurs playlists… et on n’est pas déçus 👀 #HBCIzon #Handball #Wrapped2026 #Izon #HandballFrançais TeamIzon",
-      "media": [
-        {
-          "src": "/instagram/18138781381670745-1.webp"
-        },
-        {
-          "src": "/instagram/18138781381670745-2.webp"
-        },
-        {
-          "src": "/instagram/18138781381670745-3.webp"
-        },
-        {
-          "src": "/instagram/18138781381670745-4.webp"
-        },
-        {
-          "src": "/instagram/18138781381670745-5.webp"
-        },
-        {
-          "src": "/instagram/18138781381670745-6.webp"
-        },
-        {
-          "src": "/instagram/18138781381670745-7.webp"
-        },
-        {
-          "src": "/instagram/18138781381670745-8.webp"
-        },
-        {
-          "src": "/instagram/18138781381670745-9.webp"
         }
       ]
     },
